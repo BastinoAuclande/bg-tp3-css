@@ -1,0 +1,294 @@
+/* On enlève les marges et les padding par défaut partout */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style général de la page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff;
+    color: #000;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Le conteneur principal */
+.container {
+    width: 90%;
+    margin: 0 auto;
+    max-width: 1100px;
+}
+
+/* La barre de navigation */
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+    height: 60px;
+    background-color: #fff;
+    font-size: 13px;
+    border: 1px solid black; 
+}
+
+.logo {
+    width: 110px;
+}
+
+.main-menu {
+    display: flex;
+    list-style: none;
+    flex: 1;
+    margin-left: 20px;
+}
+
+.main-menu li {
+    margin-right: 10px;
+}
+
+.right-menu {
+    display: flex;
+    list-style: none;
+}
+
+.right-menu li {
+    margin-left: 10px;
+}
+
+.main-nav a {
+    color: #262626;
+    text-decoration: none;
+    padding-bottom: 2px;
+}
+
+.main-nav a:hover {
+    border-bottom: 2px solid black;
+}
+
+/* La section showcase (le header) */
+.showcase {
+    width: 100%;
+    height: 400px;
+    background: url('../img/slide1.png') no-repeat center top;
+    background-size: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    text-align: center;
+    padding-bottom: 20px;
+    gap: 50px;
+    background-color: #fff;
+}
+
+.showcase h2,
+.showcase p {
+    margin-bottom: 10px;
+}
+
+/* Le bouton */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #378ff5;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.showcase.dark {
+    color: #fff;
+}
+
+.showcase.dark .btn {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* La section des cartes (grille) */
+.home-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+    background-color: #fff;
+    border: none;
+    height: auto;
+}
+
+.home-cards img {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.home-cards h3 {
+    margin-bottom: 5px;
+}
+
+.home-cards a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #0067b8;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.home-cards a i {
+    transition: transform 0.2s ease;
+}
+
+.home-cards a:hover i {
+    transform: translateX(10px);
+}
+
+/* La section Data Engineering */
+#bigData-intro {
+    height: 350px;
+    background: url('../img/bigData.png') no-repeat center center;
+    background-size: cover;
+    margin-bottom: 20px;
+    padding-bottom: 100px;
+    border: none;
+}
+
+#bigData-intro .content {
+    width: 40%;
+    color: #262626;
+    padding-top: 50px;
+    padding-left: 30px;
+}
+
+#bigData-intro .content p {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+/* La section ruban (Bingo Web Academy) */
+.ruban {
+    height: 350px;
+    background: url('../img/carbon2.jpg') no-repeat center center;
+    background-size: cover;
+    margin-bottom: 20px;
+    padding-bottom: 100px;
+    border: none;
+}
+
+.ruban .content {
+    width: 40%;
+    padding-top: 50px;
+    padding-left: 30px;
+}
+
+.ruban.dark .content {
+    color: #fff; 
+}
+
+.ruban .content p {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.ruban.dark .btn {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* La section follow (Suivez-nous) */
+.follow {
+    background-color: #fff;
+    width: 100%;
+    height: auto;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.follow p {
+    font-weight: bold;
+    color: #262626;
+}
+
+.follow a {
+    color: #333;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.follow a:hover {
+    color: #378ff5;
+}
+
+/* --- MODIFICATION POUR L'ÉTAPE 11 --- */
+/* La section des liens du pied de page */
+.links {
+    background-color: #f2f2f2; /* Fond gris clair */
+    width: 100%;
+    height: auto; /* Hauteur automatique */
+    padding: 40px 0; /* Espacement interne */
+    border: none; /* On enlève la bordure verte */
+}
+
+/* Le conteneur interne des liens */
+.links-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 colonnes de taille égale */
+    gap: 20px; /* Espace entre les colonnes */
+}
+
+/* Les listes dans les liens */
+.links ul {
+    list-style: none; /* Pas de puces */
+}
+
+/* Les titres des colonnes */
+.links ul h3 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #262626;
+}
+
+/* Les liens eux-mêmes */
+.links ul a {
+    color: #616161;
+    font-size: 12px;
+    text-decoration: none;
+    display: block; /* Chaque lien sur sa propre ligne */
+    margin-bottom: 10px;
+}
+
+/* Effet au survol des liens */
+.links ul a:hover {
+    color: #262626;
+    text-decoration: underline;
+}
+
+/* Les autres sections */
+.sub-footer {
+    background-color: #f2f2f2; /* Même fond gris clair */
+    width: 100%;
+    height: 100px;
+    border: none;
+}
+
+/* Le pied de page */
+footer {
+    background-color: red;
+    width: 100%;
+    height: 100px;
+    border: 1px solid black;
+}
