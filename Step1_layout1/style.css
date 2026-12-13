@@ -1,0 +1,24 @@
+/* On enlève les marges et les padding par défaut partout */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Le conteneur principal */
+.container {
+    background-color: red;
+    width: 90%;
+    margin: 0 auto; /* Pour le centrer horizontalement */
+    height: 100px;
+    border: 1px solid black;
+    max-width: 1100px;
+}
+
+/* Le pied de page */
+footer {
+    background-color: red;
+    width: 100%;
+    height: 100px;
+    border: 1px solid black;
+}
