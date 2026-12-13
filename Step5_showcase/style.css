@@ -1,0 +1,140 @@
+/* On enlève les marges et les padding par défaut partout */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style général de la page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff;
+    color: #000;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Le conteneur principal */
+.container {
+    background-color: red;
+    width: 90%;
+    margin: 0 auto;
+    border: 1px solid black;
+    max-width: 1100px;
+}
+
+/* La barre de navigation */
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+    height: 60px;
+    background-color: #fff;
+    font-size: 13px;
+    border: 1px solid black;
+}
+
+.logo {
+    width: 110px;
+}
+
+.main-menu {
+    display: flex;
+    list-style: none;
+    flex: 1;
+    margin-left: 20px;
+}
+
+.main-menu li {
+    margin-right: 10px;
+}
+
+.right-menu {
+    display: flex;
+    list-style: none;
+}
+
+.right-menu li {
+    margin-left: 10px;
+}
+
+.main-nav a {
+    color: #262626;
+    text-decoration: none;
+    padding-bottom: 2px;
+}
+
+.main-nav a:hover {
+    border-bottom: 2px solid black;
+}
+
+/* La section showcase (le header) */
+.showcase {
+    width: 100%;
+    height: 400px;
+    background: url('../img/slide1.png') no-repeat center top; /* Image de fond */
+    background-size: 30%; /* Redimensionnée à 30% */
+    display: flex;
+    flex-direction: column; /* Contenu en colonne */
+    align-items: center; /* Centré horizontalement */
+    justify-content: flex-end; /* Aligné en bas */
+    text-align: center;
+    padding-bottom: 20px; /* Marge inférieure de 20px */
+    gap: 50px; /* Espacement vertical de 50px */
+    background-color: #fff; /* Fond blanc */
+}
+
+/* Les titres et paragraphes dans le showcase */
+.showcase h2,
+.showcase p {
+    margin-bottom: 10px;
+}
+
+/* Le bouton */
+.btn {
+    display: inline-block;
+    margin-top: 20px; /* Espace de 20px en haut */
+    padding: 10px 20px;
+    background-color: #378ff5;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px; /* Forme arrondie */
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.9; /* Léger effet d'opacité au survol */
+}
+
+/* La classe dark (inverse les couleurs) */
+.showcase.dark {
+    color: #fff; /* Texte blanc */
+}
+
+.showcase.dark .btn {
+    background-color: #f4f4f4; /* Bouton clair */
+    color: #333; /* Texte foncé */
+}
+
+/* Les sections avec un fond vert clair */
+.home-cards,
+#bigData-intro,
+.ruban,
+.follow,
+.links,
+.sub-footer {
+    background-color: #d3eaac;
+    width: 100%;
+    height: 100px;
+    border: 1px solid black;
+}
+
+/* Le pied de page */
+footer {
+    background-color: red;
+    width: 100%;
+    height: 100px;
+    border: 1px solid black;
+}
